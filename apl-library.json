@@ -1,0 +1,20 @@
+{
+  "name": "mkname",
+  "package": "mkname",
+  "version": "1.0.0",
+  "title": "مكتبة mkname — مكتبة mkname للغة APL للغة APL",
+  "description": "مكتبة mkname للغة APL. كلمات عربية للغة APL تلف حزمة mkname.",
+  "entry": "mkname_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkname"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkname"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkname"
+}
